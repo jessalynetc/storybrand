@@ -15,6 +15,7 @@ skills/
 │   │   ├── web-page.md               # Format guides
 │   │   ├── short-video.md
 │   │   ├── article.md
+│   │   ├── outreach.md               # LinkedIn and email messages
 │   │   └── other-formats.md
 │   ├── examples/
 │   └── evals/                        # Sample test requests
@@ -28,7 +29,7 @@ skills/
 
 | Skill | When you want |
 |---|---|
-| **Universal Storytelling** | A page, script, article, email, post or talk on any subject |
+| **Universal Storytelling** | A page, script, article, email, outreach message, post or talk on any subject |
 | **Personal StoryBrand Builder** | Your personal brand, resume, LinkedIn or interview pitch. Needs the master installed too |
 
 ## Install
@@ -52,11 +53,15 @@ It turns scattered career material (resumes, case studies, recommendations, self
 - A **BrandScript** built one approved stage at a time
 - **Ready-to-use copy:** portfolio hero, LinkedIn, resume summary, interview intros
 - **Tailored pitch kits** for specific roles
-- **Per-application workspaces and pitch decks** for top-priority roles, built from the same approved claims
+- **Application assets** in order: pitch deck, landing page that explains your fit, an optional concept case study and prototype for top-priority roles, and a message to the hiring team
 
 Each new project, metric or recommendation goes through a simple update protocol, so approved decisions are never silently overwritten. Missing evidence never blocks progress.
 
-To start, say *"Help me build my personal StoryBrand."* Share your materials and 5 to 10 target job descriptions, and approve each stage as you go.
+**What you need to bring:** the skill contains no personal information, so it needs your resume, 2 or 3 projects in detail, 5 to 10 real job postings and the direction you want. The full checklist is in [`00-start-here.md`](skills/personal-storybrand-builder/templates/00-start-here.md).
+
+**Privacy:** your materials stay in your own private workspace. Don't commit them to this repository.
+
+To start, say *"Help me build my personal StoryBrand."* Approve each stage as you go.
 
 ## Credit
 The 7-part structure comes from Donald Miller's *Building a StoryBrand*. These skills summarize the ideas in their own words. They are not affiliated with StoryBrand.

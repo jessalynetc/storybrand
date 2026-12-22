@@ -2,7 +2,7 @@
 
 Read the 7-part message in the `universal-storytelling` skill first. This file adds only what changes for a personal brand.
 
-The person reading the materials (usually a hiring manager or a design, engineering or product leader) is the hero. The candidate is the guide who helps them win.
+The person reading the materials (usually a hiring manager or team leader) is the hero. The candidate is the guide who helps them win.
 
 | # | Element | Personal-brand question | Career mistake |
 |---|---|---|---|

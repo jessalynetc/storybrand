@@ -1,6 +1,6 @@
 ---
 name: universal-storytelling
-description: Turns an idea, product, experience or set of facts into a clear, true, well-told story in the right format. Use when the user wants to write, plan, rewrite or critique a web page, landing page, social video script (Reel, TikTok, Short), article, blog post, newsletter, email, social post, talk or presentation, or when they say a message is boring, confusing or not landing, or ask for a hook, headline, angle, brand message or StoryBrand. Also use to turn one idea into several formats. Also the shared base that child skills such as personal-storybrand-builder build on. For a job seeker's personal brand, resume or interview pitch, start with personal-storybrand-builder, which uses this skill for the shared rules.
+description: Turns an idea, product, experience or set of facts into a clear, true, well-told story in the right format. Use when the user wants to write, plan, rewrite or critique a web page, landing page, social video script (Reel, TikTok, Short), article, blog post, newsletter, email, social post, talk or presentation, or a LinkedIn or email outreach message to a hiring team, client or new contact, or when they say a message is boring, confusing or not landing, or ask for a hook, headline, angle, brand message or StoryBrand. Also use to turn one idea into several formats. Also the shared base that child skills such as personal-storybrand-builder build on. For a job seeker's personal brand, resume or interview pitch, start with personal-storybrand-builder, which uses this skill for the shared rules.
 ---
 
 # Universal Storytelling
@@ -28,7 +28,7 @@ Ask at most 3 questions, and only when the answer would change the story. Otherw
 ### 2. Write the brief
 Read `references/story-brief.md` and fill in the brief. Choose the story shape from `references/story-shapes.md`. For a brand message or full page, also read `references/storybrand-framework.md`.
 
-- **Small piece** (video script, post, email): give a short brief and the draft together, so the user can react to something real.
+- **Small piece** (video script, post, email, outreach message): give a short brief and the draft together, so the user can react to something real.
 - **Large piece** (full web page, long article, talk, or several formats at once): show the brief and get approval first, because a wrong angle is expensive to fix later. If the user asked for everything in one go, continue and flag the assumptions.
 
 ### 3. Draft for the format
@@ -39,6 +39,7 @@ Read only the guide you need:
 | Web page, landing page, product page, portfolio page | `references/web-page.md` |
 | Reel, TikTok, YouTube Short, short ad | `references/short-video.md` |
 | Article, blog post, essay, newsletter essay | `references/article.md` |
+| LinkedIn or email outreach to a hiring team, client or new contact | `references/outreach.md` |
 | Email, social post, talk, deck, long video | `references/other-formats.md` |
 
 Read `references/evidence-and-voice.md` before writing any claim or final copy. For a finished sample of one idea in three formats, see `examples/one-idea-three-formats.md`. Copy its method, never its words or facts.
@@ -64,6 +65,7 @@ A use case with its own procedure, such as a job search, gets its own skill that
 | Story shapes and craft | `references/story-shapes.md` |
 | Claim labels, contradiction check, voice | `references/evidence-and-voice.md` |
 | Quality checks and message audit | `references/story-check.md` |
+| Format guides, such as outreach and web page | The format table above |
 
 When a child skill is running:
 - Follow the child's order, approvals and output formats. Read only the shared file it asks for, and don't restart this workflow.

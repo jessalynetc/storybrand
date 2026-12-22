@@ -29,6 +29,7 @@ Aim for 4 or more on each. Rewrite the lowest first.
 - **Web page:** do the headline, supporting line and button make sense on their own?
 - **Short video:** is the spoken word count right for the length? Does the opening work with the sound off?
 - **Article:** do the subheadings alone tell the argument? Is the best objection answered?
+- **Outreach:** could this message go to anyone else unchanged? If so, rewrite the first line. Can the ask be answered in a sentence?
 - **Email or post:** does the first line earn the second?
 
 ## Message audit

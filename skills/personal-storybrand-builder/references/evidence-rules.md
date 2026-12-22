@@ -13,9 +13,11 @@ Lock each resolved conflict in `10-decision-log.md`.
 A projection, recollection or team result must not become a personal, achieved result. A **P** claim is never presented as a result.
 
 ## Calibrated wording
+Generic examples, not claims about anyone.
+
 | Instead of | Say |
 |---|---|
-| "Redirected the project" | "My investigation surfaced the root cause; the team adopted my recommendation" |
-| "Increased X by 30%" (projected) | "Targeting a 30% increase" |
-| "NPS 66" (from a pilot, reported by a PM) | "A pilot survey reported NPS 66" |
-| "Built the design system" (shared) | "Led / contributed to …" with the exact scope |
+| "Turned the project around" | "I found the cause of the delay, and the team acted on it" |
+| "Cut costs by 15%" (forecast) | "Planned to cut costs by 15%" |
+| "Customers love it" (one pilot) | "In a pilot, customers rated it 4 out of 5" |
+| "Built the onboarding program" (shared) | "Led / contributed to …" with the exact scope |
