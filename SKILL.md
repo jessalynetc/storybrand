@@ -51,7 +51,7 @@ When a store cannot overwrite files (some connectors only create), upload the ne
 - Inventory what has already been provided.
 
 ### Phase 1 · Capture
-Use `templates/strengths-intake.md` and `templates/jd-intake.md`. Accept any format: resumes, case studies, project archives, performance reviews, recommendations, portfolio links, LinkedIn screenshots, self-reflection notes, live projects.
+Use `templates/00-strengths-intake.md` and `templates/00-jd-intake.md`. Accept any format: resumes, case studies, project archives, performance reviews, recommendations, portfolio links, LinkedIn screenshots, self-reflection notes, live projects.
 - Read everything before answering. Fetch links when possible. Say plainly what could not be read.
 - If they already have a persona document (strengths, USP), treat it as the base and build on it. Do not replace it.
 

@@ -46,5 +46,17 @@ personal-storybrand-builder/
 3. Share your materials and 5 to 10 target job descriptions.
 4. Approve each stage as you go. Ask for applications or a role-specific pitch when ready.
 
+## Also in this repository: Universal Storytelling
+[`skills/universal-storytelling/`](skills/universal-storytelling/SKILL.md) is a separate skill for everything beyond the job search: web pages, short video scripts, articles, emails, posts and talks.
+
+It decides the story once in a one-page brief, then shapes it for each format. It works alone, or it can start from the BrandScript, evidence ledger and voice rules made by Personal StoryBrand Builder.
+
+| Use this skill | When you want |
+|---|---|
+| Personal StoryBrand Builder (this folder) | Your personal brand, resume, LinkedIn or interview pitch |
+| Universal Storytelling | A page, script, article, post or talk on any subject |
+
+To install it, copy `skills/universal-storytelling/` into your agent's skills directory, or zip that folder and upload it as its own skill in Claude. Then try: *"Write a 30-second Reel about…"* or *"Why isn't this landing page working?"*
+
 ## Credit
 The 7-part structure comes from Donald Miller's *Building a StoryBrand*. This skill summarizes the ideas in its own words and adapts them for personal career branding. It is not affiliated with StoryBrand.

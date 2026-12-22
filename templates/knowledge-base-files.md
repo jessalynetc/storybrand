@@ -32,6 +32,24 @@ Status key: V · SR · TP · I · H · P · C · U (see evidence rules)
 -
 
 ---
+## 04-audience-research.md
+**The hero:** who decides, at what kind of company, and what they need now
+
+| Ask from the target JDs | Count | Which JDs | Matching strength | Evidence IDs | Gap? |
+|---|---|---|---|---|---|
+
+**What the JDs do not ask for** (supporting proof, not headlines)
+-
+
+**Problem in their words** (quotes from JDs or conversations, with sources)
+-
+
+**Internal concerns** (mark as H unless someone actually said it)
+-
+
+**Employer the person wants next:** (stated direction outranks where the evidence clusters)
+
+---
 ## 05-storybrand-workbook.md
 For each stage: status (draft / approved + date), evidence, draft statement, open questions.
 
