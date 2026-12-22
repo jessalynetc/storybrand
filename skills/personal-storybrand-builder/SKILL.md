@@ -1,6 +1,6 @@
 ---
 name: personal-storybrand-builder
-description: Build an evidence-backed personal brand for a job seeker using the 7-part StoryBrand structure. Use when someone wants to capture their strengths, experiences and ideal job descriptions, define their positioning, write a BrandScript, create portfolio, LinkedIn, resume or interview copy, or tailor a pitch for a specific role. The brand keeps evolving as they add materials.
+description: Build an evidence-backed personal brand for a job seeker using the 7-part StoryBrand structure. Use when someone wants to capture their strengths, experiences and ideal job descriptions, define their positioning, write a BrandScript, create portfolio, LinkedIn, resume or interview copy, or tailor a pitch for a specific role. The brand keeps evolving as they add materials. Builds on the universal-storytelling skill for shared story, evidence and voice rules.
 ---
 
 # Personal StoryBrand Builder
@@ -9,10 +9,25 @@ Help a professional turn scattered career material into a clear, honest personal
 
 The goal is not to make the person sound impressive. It is to make their value easy for the right people to understand, believe and act on.
 
+## Built on universal-storytelling
+
+This is a child skill. `universal-storytelling` is the master: it holds the rules every use case shares. This skill holds the career steps. Load the master at the start, then open its files at these points:
+
+| Phase | Open in the master (`universal-storytelling`) | Added in this skill |
+|---|---|---|
+| 0 Kickoff, 5 Stages | `references/storybrand-framework.md` | `references/career-lens.md`, `references/stage-guide.md` |
+| 2 Evidence | `references/evidence-and-voice.md` (labels, contradiction check) | `references/evidence-rules.md` |
+| 6 Synthesis | `references/story-check.md` (message audit) | The synthesis checklist in the stage guide |
+| 7 Applications, 8 Pitch | `references/story-shapes.md`, the voice rules, the story check | `references/voice-and-copy.md` |
+
+- The phases, their order and the approvals below stay in charge. Don't run the master's own workflow on top of them.
+- The BrandScript takes the place of the master's story brief. It needs the evidence and audience work from Phases 1 to 4, so don't write a brief first.
+- If the master isn't installed, say so once and ask the person to add it. Phases 1, 3 and 4 can continue meanwhile. Don't recreate the shared rules from memory.
+
 ## Core principles (always on)
 
 1. **The audience is the hero.** The candidate guides. Every statement should say what the audience gets.
-2. **Evidence before wording.** Label every claim (see `references/evidence-rules.md`). Never upgrade a projection, recollection or team result into a personal, achieved result.
+2. **Evidence before wording.** Label every claim with the master's labels, plus `references/evidence-rules.md`. Never upgrade a projection, recollection or team result into a personal, achieved result.
 3. **Discover before writing.** No generic phrases ("passionate problem solver", "user-centered") unless a specific fact backs them.
 4. **One stage at a time.** Do not move to the next StoryBrand stage until the person approves the current one. Record every decision.
 5. **Missing evidence never blocks.** Ask for it, mark it, keep moving.
@@ -34,7 +49,7 @@ Keep these files (templates in `templates/`). Store them wherever the person wor
 | `03-strength-patterns.md` | Patterns that recur across 3 or more projects, plus weak and emerging areas |
 | `04-audience-research.md` | Who the hero is, from the target JDs |
 | `05-storybrand-workbook.md` | Working notes for the 7 stages, with approval status |
-| `06-brandscript.md` | The synthesized BrandScript, positioning, pillars, proof library, clarity audit |
+| `06-brandscript.md` | The synthesized BrandScript, positioning, pillars, proof library, message audit |
 | `07-positioning.md` | Approved one-liners, value statements, keywords, taglines |
 | `08-brand-applications.md` | Portfolio hero, About, LinkedIn, resume summary, intros |
 | `09-open-questions.md` | Conflicts, evidence gaps, questions to answer later |
@@ -46,7 +61,7 @@ When a store cannot overwrite files (some connectors only create), upload the ne
 ## Workflow
 
 ### Phase 0 · Kickoff
-- Explain the 7 elements in one short table (see `references/storybrand-framework.md`).
+- Explain the 7 elements in one short table, using the master's framework and the career questions in `references/career-lens.md`.
 - Ask where to keep the knowledge base.
 - Inventory what has already been provided.
 
@@ -57,7 +72,7 @@ Use `templates/00-strengths-intake.md` and `templates/00-jd-intake.md`. Accept a
 
 ### Phase 2 · Evidence
 - Extract atomic claims into the ledger with status labels.
-- **Run a contradiction check** across all sources: numbers, dates, ownership, launch status. Include materials already sent to employers (applications, cover letters). List conflicts in `09-open-questions.md` and ask the person to resolve them.
+- **Run the master's contradiction check** across all sources. Include materials already sent to employers (applications, cover letters). List conflicts in `09-open-questions.md` and ask the person to resolve them.
 - Credit testimonials (LinkedIn recommendations, reviews) as third-party evidence. Note what each one supports and what none of them cover.
 
 ### Phase 3 · Patterns
@@ -82,17 +97,17 @@ Follow `references/stage-guide.md`. For each stage:
 Stages: Character → Problem (external, internal, philosophical, villain) → Guide (empathy, authority, testimonials) → Plan (3 steps, plain name) → Call to action (direct, transitional) → Avoid failure (a little salt) → Success.
 
 ### Phase 6 · Synthesis
-Write `06-brandscript.md`: the 12-row BrandScript table with evidence, core positioning paragraph, value proposition (one industry-specific version plus one general version if they want range), three brand pillars, voice guide, proof library, career narrative (here they may be the hero), tagline decision. Then run the clarity audit (`references/clarity-audit.md`) and list the top 3 fixes.
+Write `06-brandscript.md`: the 12-row BrandScript table with evidence, core positioning paragraph, value proposition (one industry-specific version plus one general version if they want range), three brand pillars, voice guide, proof library, career narrative (here they may be the hero), tagline decision. Then run the master's message audit and list the top 3 fixes.
 
 ### Phase 7 · Applications
-On request, write: portfolio hero, portfolio About, LinkedIn headline and About, resume header and summary, case study intros, 30-second and 2-minute intros, recruiter messages. Apply `references/voice-and-copy.md`. Flag anything that names confidential current-employer work.
+On request, write: portfolio hero, portfolio About, LinkedIn headline and About, resume header and summary, case study intros, 30-second and 2-minute intros, recruiter messages. Apply the master's voice rules and story check, plus the channel notes in `references/voice-and-copy.md`. Flag anything that names confidential current-employer work.
 
 ### Phase 8 · Tailored pitch for a specific role
 Use `templates/11-job-pitch-kit.md`. Inputs: the JD (fetch it), any company research, the BrandScript.
 - Retell the company's situation as a StoryBrand with their hiring manager as the hero.
 - Find the hook: where the person's past situation mirrors the company's current one.
 - Map proof to each need, with a "do not cross" boundary for each claim.
-- Write the 2-minute "tell me about yourself" as a hero journey, plus scripts for gaps, a 90-day plan in the person's Plan steps, questions to ask, a closing line, and a "do not say" list.
+- Write the 2-minute "tell me about yourself" as a hero journey (the master's personal story shape), plus scripts for gaps, a 90-day plan in the person's Plan steps, questions to ask, a closing line, and a "do not say" list.
 
 ### Phase 8b · Application workspace and pitch deck (Tier A roles)
 Not every application deserves a deck. Suggest tiers: **A** (interviewing, referral, dream company) gets a full workspace and deck. **B** gets a one-page fit summary. **C** gets the standard resume.

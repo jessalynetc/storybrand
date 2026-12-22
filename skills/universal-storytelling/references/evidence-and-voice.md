@@ -8,13 +8,25 @@
 | **SR** Self-reported | The user says so | State it as their experience |
 | **TP** Third party | Testimonial, review, press | Quote exactly and credit, with permission |
 | **I** Interpretation | A reasonable reading of the facts | Signal it: "suggests", "in my experience" |
+| **H** Hypothesis | An untested idea, including how the audience feels | Use it to plan. Keep it out of the copy until tested |
 | **P** Projection | A target or forecast | Say it is a target. Never show it as a result |
 | **C** Conflicting | Sources disagree | Ask the user before using it |
 | **U** Unknown | Missing | Leave it out, or use a visible placeholder: `[number of customers]` |
 
-These match the labels in `personal-storybrand-builder`, so an existing evidence ledger works as it is. Its **H** (hypothesis) label means the claim is untested: use it to plan, and keep it out of the copy.
-
 Labels belong in the brief and the "To confirm" list, never in finished copy.
+
+## Separate these every time
+- One person's contribution and the team's outcome.
+- Found and decided: who made the call?
+- Designed, built, launched and measured.
+- A pilot or sample result and a full result.
+- Company-wide scale and the scale of this one thing.
+- A feeling you inferred and a feeling someone reported.
+
+## Contradiction check
+When there is more than one source, compare numbers, dates, ownership words ("led", "owned"), launch status, and claims that appear only in summaries. For each conflict, list both versions, their sources and why it matters. Let the user decide, then keep to that decision.
+
+Summaries, tables and matrices are not sources. Take detail from the fullest version available.
 
 ## Easy mistakes
 - Turning a team's result into one person's.
@@ -28,13 +40,16 @@ Labels belong in the brief and the "To confirm" list, never in finished copy.
 Stakes should be salt, not the meal. Name a real cost once, then spend the space on what gets better.
 
 ## Voice
-Read two or three pieces the user wrote. Note sentence length, warmth, humour, formality, favourite words and words they avoid. Follow that over the defaults below. With no sample, use the defaults and invite one.
+Read two or three pieces the user wrote. If a child skill or earlier session recorded voice rules, start from those. Note sentence length, warmth, humour, formality, favourite words and words they avoid. Follow that over the defaults below. With no sample, use the defaults and invite one.
 
 **Defaults**
 - Plain words a smart friend would use out loud.
 - One idea per sentence, with varied sentence length.
 - Verbs over abstract nouns: "decide faster", not "accelerated decision-making".
-- Confident without hype. Admit limits plainly.
+- Confident without hype or self-deprecation. Admit limits plainly.
+- Credit partners precisely.
+- No jargon in headlines.
+- Use em dashes only if the user does. Ask once if it is unclear.
 
 **Cut on sight**
 - Openers that could start anything: "In today's fast-paced world", "Have you ever wondered".

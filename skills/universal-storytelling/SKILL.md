@@ -1,6 +1,6 @@
 ---
 name: universal-storytelling
-description: Turns an idea, product, experience or set of facts into a clear, true, well-told story in the right format. Use when the user wants to write, plan, rewrite or critique a web page, landing page, social video script (Reel, TikTok, Short), article, blog post, newsletter, email, social post, talk or presentation, or when they say a message is boring, confusing or not landing, or ask for a hook, headline, angle, brand message or StoryBrand. Also use to turn one idea into several formats. For a job seeker's full personal brand, resume or interview pitch, use personal-storybrand-builder instead.
+description: Turns an idea, product, experience or set of facts into a clear, true, well-told story in the right format. Use when the user wants to write, plan, rewrite or critique a web page, landing page, social video script (Reel, TikTok, Short), article, blog post, newsletter, email, social post, talk or presentation, or when they say a message is boring, confusing or not landing, or ask for a hook, headline, angle, brand message or StoryBrand. Also use to turn one idea into several formats. Also the shared base that child skills such as personal-storybrand-builder build on. For a job seeker's personal brand, resume or interview pitch, start with personal-storybrand-builder, which uses this skill for the shared rules.
 ---
 
 # Universal Storytelling
@@ -26,7 +26,7 @@ Read everything the user has given before asking anything. If they have a BrandS
 Ask at most 3 questions, and only when the answer would change the story. Otherwise make a sensible assumption and mark it.
 
 ### 2. Write the brief
-Read `references/story-brief.md` and fill in the brief. Choose the story shape from `references/story-shapes.md`.
+Read `references/story-brief.md` and fill in the brief. Choose the story shape from `references/story-shapes.md`. For a brand message or full page, also read `references/storybrand-framework.md`.
 
 - **Small piece** (video script, post, email): give a short brief and the draft together, so the user can react to something real.
 - **Large piece** (full web page, long article, talk, or several formats at once): show the brief and get approval first, because a wrong angle is expensive to fix later. If the user asked for everything in one go, continue and flag the assumptions.
@@ -53,6 +53,24 @@ Give the user, in this order:
 3. **To confirm:** assumptions, and claims that need proof. Leave this out if there are none.
 
 Offer 2 or 3 alternatives only for the opening line, where the choice matters most. Don't explain the framework unless asked.
+
+## Child skills
+A use case with its own procedure, such as a job search, gets its own skill that builds on this one. This skill holds what every use case shares. The child holds only its own steps, inputs, templates and examples.
+
+| Shared rule | File |
+|---|---|
+| The 7-part message | `references/storybrand-framework.md` |
+| Story brief | `references/story-brief.md` |
+| Story shapes and craft | `references/story-shapes.md` |
+| Claim labels, contradiction check, voice | `references/evidence-and-voice.md` |
+| Quality checks and message audit | `references/story-check.md` |
+
+When a child skill is running:
+- Follow the child's order, approvals and output formats. Read only the shared file it asks for, and don't restart this workflow.
+- Don't ask again for anything the child has already collected.
+- A child can add stricter rules. It can't loosen the truth rules.
+
+**Choosing where a new use case goes:** if it differs only in length and layout, add a format guide here. If it has its own steps, inputs or approvals, make it a child skill.
 
 ## Reusing one idea across formats
 Keep the hero, problem, proof and action the same. Change the opening, depth and order. Each piece must work alone for someone who has seen none of the others. Never cut an article down into a script: go back to the brief and pick the single strongest moment.

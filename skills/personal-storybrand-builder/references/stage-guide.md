@@ -41,4 +41,4 @@ Work one stage at a time. Each needs approval before the next.
 - A success statement. Often a tagline candidate comes out of this stage.
 
 ## Synthesis checklist
-BrandScript table · core positioning · value proposition (specific and general) · 3 pillars · voice · proof library · career narrative · tagline decision · clarity audit.
+BrandScript table · core positioning · value proposition (specific and general) · 3 pillars · voice · proof library · career narrative · tagline decision · message audit (from the master).

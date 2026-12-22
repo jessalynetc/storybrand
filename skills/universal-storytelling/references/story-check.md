@@ -31,6 +31,26 @@ Aim for 4 or more on each. Rewrite the lowest first.
 - **Article:** do the subheadings alone tell the argument? Is the best objection answered?
 - **Email or post:** does the first line earn the second?
 
+## Message audit
+Use this for a BrandScript, brand message or full web page. Score each from 1 to 5, with a one-line reason and a fix.
+
+| Criterion | Question |
+|---|---|
+| Audience identified | Is it obvious who this is for? |
+| Audience is the hero | Is it more about their win than your credentials? |
+| Problem is obvious | Would they recognize their problem in one read? |
+| Internal concern | Does it speak to how the problem feels? |
+| Empathy and authority | Are both present, with proof behind the authority? |
+| Plan is simple | Three steps, in plain words? |
+| Action is clear | One action, worded the same everywhere? |
+| Stakes are realistic | Proportionate and backed by evidence? |
+| Success is explicit | Can they picture the result? |
+| Plain language | Are the headlines free of jargon? |
+| Nothing extra | Can anything be cut? |
+| Results over activities | Outcomes, not task lists? |
+
+End with the top 3 fixes, ordered by impact.
+
 ## Final pass
 1. Read it aloud and fix anything you stumble on.
 2. Delete the first sentence. If nothing is lost, leave it out.

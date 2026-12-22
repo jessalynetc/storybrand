@@ -1,16 +1,14 @@
-# Voice and copy
+# Career voice and channels
 
-## Learn the voice first
-Read the person's own writing (LinkedIn, emails, reflections). Note sentence length, warmth, formality and what they never say. Record their rules in `07-positioning.md` and follow them.
+Use the voice rules in the `universal-storytelling` skill (`evidence-and-voice.md`). This file adds only the career defaults and channels.
 
-## Defaults (when the person has no rules yet)
-- One idea per sentence. Aim for 8 to 18 words.
-- Plain words. No jargon in headlines.
+Read the person's own writing (LinkedIn, emails, reflections) and record their rules in `07-positioning.md`.
+
+## Career defaults (when the person has no rules yet)
+- Aim for 8 to 18 words a sentence.
 - Story first: open with a small, concrete moment.
 - Close on a concrete result, not a question.
-- Confident, not loud. No self-deprecation, no hype.
-- Credit partners precisely. Name your exact contribution.
-- No em dashes if the person dislikes them. Ask once.
+- Name your exact contribution.
 
 ## Two registers
 - **Narrative** (About, case studies): warm, anecdote-first.
