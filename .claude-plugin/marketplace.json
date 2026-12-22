@@ -1,0 +1,12 @@
+{
+  "name": "storybrand",
+  "description": "Storytelling skills: one master skill and the use cases built on it.",
+  "owner": { "name": "jessalynetc" },
+  "plugins": [
+    {
+      "name": "storybrand-skills",
+      "source": "./",
+      "description": "Universal Storytelling (master) and Personal StoryBrand Builder (job search)."
+    }
+  ]
+}
