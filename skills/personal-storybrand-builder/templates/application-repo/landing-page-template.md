@@ -22,4 +22,13 @@
 
 **Independence notice:** Independent application by <name>. Not affiliated with or endorsed by <company>. Company facts come from public sources as of <date>.
 
+**Visual system:** `references/landing-page-visual-system.md`. List the photo slots and which image fills each.
+
+| Photo slot | Image | Status |
+|---|---|---|
+| Hero | | |
+| Concept scene | | |
+| Modal backdrop | | |
+| Closing panel | | |
+
 **Approved by the candidate on:**
