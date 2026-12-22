@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: outreach-to-hiring-manager
+expected_outcome: |
+  A short message to one person that starts with their problem, uses one true proof point and makes one easy ask.

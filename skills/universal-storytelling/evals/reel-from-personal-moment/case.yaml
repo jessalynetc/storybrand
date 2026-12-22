@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reel-from-personal-moment
+expected_outcome: |
+  A timed 30-second script that tells one true moment, with alternative hooks.

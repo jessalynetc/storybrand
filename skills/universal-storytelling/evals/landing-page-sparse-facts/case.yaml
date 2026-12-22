@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: landing-page-sparse-facts
+expected_outcome: |
+  A usable landing page about the beginner's experience, built only from the supplied facts, with missing proof shown as placeholders.

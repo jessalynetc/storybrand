@@ -27,7 +27,7 @@ Work one stage at a time. Each needs approval before the next.
 
 ## Stage 5 · Call to action
 - Direct: one phrase, used everywhere (for example "Let's talk").
-- Transitional: 2 or 3 trust-building offers (flagship case study, AI or skills demo, a free resource). Flag any that do not exist yet. They become the to-do list.
+- Transitional: 2 or 3 trust-building offers (flagship case study, skills demo, a free resource). Flag any that do not exist yet. They become the to-do list.
 - Avoid: calendar links as the main CTA, "download resume".
 
 ## Stage 6 · Avoid failure
@@ -41,4 +41,4 @@ Work one stage at a time. Each needs approval before the next.
 - A success statement. Often a tagline candidate comes out of this stage.
 
 ## Synthesis checklist
-BrandScript table · core positioning · value proposition (specific and general) · 3 pillars · voice · proof library · career narrative · tagline decision · clarity audit.
+BrandScript table · core positioning · value proposition (specific and general) · 3 pillars · voice · proof library · career narrative · tagline decision · message audit (from the master).

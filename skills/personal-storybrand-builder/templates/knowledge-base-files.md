@@ -12,7 +12,7 @@ Copy each section into its own file when starting.
 
 ---
 ## 02-evidence-ledger.md
-Status key: V · SR · TP · I · H · P · C · U (see evidence rules)
+Status key: V · SR · TP · I · H · P · C · U (defined in universal-storytelling, `evidence-and-voice.md`)
 
 | ID | Source | Project | Claim | Contribution | Outcome | Status | Brand relevance | Confidence | Follow-up |
 |---|---|---|---|---|---|---|---|---|---|
@@ -30,6 +30,24 @@ Status key: V · SR · TP · I · H · P · C · U (see evidence rules)
 
 **Tensions to explore**
 -
+
+---
+## 04-audience-research.md
+**The hero:** who decides, at what kind of company, and what they need now
+
+| Ask from the target JDs | Count | Which JDs | Matching strength | Evidence IDs | Gap? |
+|---|---|---|---|---|---|
+
+**What the JDs do not ask for** (supporting proof, not headlines)
+-
+
+**Problem in their words** (quotes from JDs or conversations, with sources)
+-
+
+**Internal concerns** (mark as H unless someone actually said it)
+-
+
+**Employer the person wants next:** (stated direction outranks where the evidence clusters)
 
 ---
 ## 05-storybrand-workbook.md
@@ -60,7 +78,7 @@ For each stage: status (draft / approved + date), evidence, draft statement, ope
 | Avoid failure | | |
 | Success | | |
 
-A. Core positioning · B. Value proposition (specific + general) · C. Three pillars (name, definition, audience relevance, projects, evidence, differentiator) · D. Voice · E. Proof library · F. Career narrative · Tagline decision · Clarity audit
+A. Core positioning · B. Value proposition (specific + general) · C. Three pillars (name, definition, audience relevance, projects, evidence, differentiator) · D. Voice · E. Proof library · F. Career narrative · Tagline decision · Message audit
 
 ---
 ## 07-positioning.md

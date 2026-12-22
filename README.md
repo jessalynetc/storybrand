@@ -1,7 +1,50 @@
-# Personal StoryBrand Builder
+# StoryBrand skills
 
-An AI agent skill that helps professionals build an evidence-backed personal brand using the 7-part StoryBrand structure. The hiring audience is the hero, and you are the guide.
+AI agent skills for clear, honest storytelling. One master skill holds the shared rules. Use cases with their own procedure are child skills that build on it.
 
+```
+skills/
+├── universal-storytelling/        # MASTER: shared rules and general formats
+│   ├── SKILL.md
+│   ├── references/
+│   │   ├── storybrand-framework.md   # The 7-part message
+│   │   ├── story-brief.md            # One-page brief
+│   │   ├── story-shapes.md           # Customer story, personal story, explainer
+│   │   ├── evidence-and-voice.md     # Claim labels, contradiction check, voice
+│   │   ├── story-check.md            # Quality checks and message audit
+│   │   ├── web-page.md               # Format guides
+│   │   ├── short-video.md
+│   │   ├── article.md
+│   │   ├── outreach.md               # LinkedIn and email messages
+│   │   └── other-formats.md
+│   ├── examples/
+│   └── evals/                        # Sample test requests
+└── personal-storybrand-builder/   # CHILD: job search and personal brand
+    ├── SKILL.md                      # The workflow (phases 0–9)
+    ├── references/                   # Career-only additions
+    └── templates/                    # Intake, knowledge base, pitch kit, application workspace
+```
+
+## Which skill to use
+
+| Skill | When you want |
+|---|---|
+| **Universal Storytelling** | A page, script, article, email, outreach message, post or talk on any subject |
+| **Personal StoryBrand Builder** | Your personal brand, resume, LinkedIn or interview pitch. Needs the master installed too |
+
+## Install
+Install each skill from its own folder. For the job search, install **both**.
+
+- **Claude Code:** copy both folders inside `skills/` into `~/.claude/skills/`.
+- **Claude app:** zip each folder and upload it as its own skill.
+
+When a shared rule changes, edit it in `universal-storytelling` and reinstall only that skill. The child uses the new version the next time it runs.
+
+## Adding a use case
+- **Only the length or layout differs** (for example a podcast intro): add a format guide to `universal-storytelling/references/` and list it in its `SKILL.md`.
+- **It has its own steps, inputs or approvals** (for example a fundraising pitch): add a child skill folder. Keep only its own steps there, and point to the master for the rest.
+
+## Personal StoryBrand Builder
 It turns scattered career material (resumes, case studies, recommendations, self-reflection, target job descriptions) into:
 
 - An **evidence ledger** that separates what is verified from what is self-reported, projected or conflicting
@@ -10,41 +53,19 @@ It turns scattered career material (resumes, case studies, recommendations, self
 - A **BrandScript** built one approved stage at a time
 - **Ready-to-use copy:** portfolio hero, LinkedIn, resume summary, interview intros
 - **Tailored pitch kits** for specific roles
-- **Per-application workspaces and pitch decks** for top-priority roles, built from the same approved claims
+- **Application assets** matched to how much each role matters, plus a message to the hiring team:
+  - **Tier A:** pitch deck, landing page, intro video, and an optional concept case study and prototype
+  - **Tier B:** landing page and intro video
+  - **Tier C:** short pitch deck
+  - The skill writes the video script. You record the video and add it
 
-The brand keeps evolving. Each new project, metric or recommendation goes through a simple update protocol, so approved decisions are never silently overwritten.
+Each new project, metric or recommendation goes through a simple update protocol, so approved decisions are never silently overwritten. Missing evidence never blocks progress.
 
-## Why it's different
-- **Honest by design.** Every claim carries an evidence label. Projections are never shown as results.
-- **Contradiction checks.** It compares numbers, dates and ownership across all your materials, including applications you've already sent.
-- **Market-tested positioning.** It counts what your target JDs actually ask for and maps that to your strengths.
-- **Your voice.** It learns how you write and keeps it.
-- **Missing evidence never blocks progress.**
+**What you need to bring:** the skill contains no personal information, so it needs your resume, 2 or 3 projects in detail, 5 to 10 real job postings and the direction you want. The full checklist is in [`00-start-here.md`](skills/personal-storybrand-builder/templates/00-start-here.md).
 
-## Structure
-```
-personal-storybrand-builder/
-├── SKILL.md                      # The workflow (phases 0–9)
-├── references/
-│   ├── storybrand-framework.md   # The 7 elements, adapted for personal brands
-│   ├── evidence-rules.md         # Labels, contradiction checks, calibrated wording
-│   ├── stage-guide.md            # What each stage delivers
-│   ├── clarity-audit.md          # 12-point editorial audit
-│   ├── voice-and-copy.md         # Voice rules and channel specs
-│   └── iteration-protocol.md     # How the brand evolves with new material
-└── templates/
-    ├── 00-strengths-intake.md
-    ├── 00-jd-intake.md
-    ├── knowledge-base-files.md   # Skeletons for files 01–10
-    ├── 11-job-pitch-kit.md
-    └── application-repo/         # Per-application workspace + 10-slide deck outline (Tier A roles)
-```
+**Privacy:** your materials stay in your own private workspace. Don't commit them to this repository.
 
-## How to use
-1. Add the folder to your agent's skills directory (for example `~/.claude/skills/` for Claude Code), or upload it as a skill in Claude.
-2. Start with: *"Help me build my personal StoryBrand."*
-3. Share your materials and 5 to 10 target job descriptions.
-4. Approve each stage as you go. Ask for applications or a role-specific pitch when ready.
+To start, say *"Help me build my personal StoryBrand."* Approve each stage as you go.
 
 ## Credit
-The 7-part structure comes from Donald Miller's *Building a StoryBrand*. This skill summarizes the ideas in its own words and adapts them for personal career branding. It is not affiliated with StoryBrand.
+The 7-part structure comes from Donald Miller's *Building a StoryBrand*. These skills summarize the ideas in their own words. They are not affiliated with StoryBrand.
