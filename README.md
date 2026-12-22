@@ -33,12 +33,14 @@ skills/
 | **Personal StoryBrand Builder** | Your personal brand, resume, LinkedIn or interview pitch. Needs the master installed too |
 
 ## Install
-Install each skill from its own folder. For the job search, install **both**.
 
-- **Claude Code:** copy both folders inside `skills/` into `~/.claude/skills/`.
-- **Claude app:** zip each folder and upload it as its own skill.
+**From GitHub, kept up to date (recommended).** In Claude, open **Customize > Plugins**, choose **Add marketplace** and enter `jessalynetc/storybrand`. Install **storybrand-skills**, which contains both skills. Turn on **Sync automatically** for the marketplace, or use **Check for updates** after a change.
 
-When a shared rule changes, edit it in `universal-storytelling` and reinstall only that skill. The child uses the new version the next time it runs.
+**From files.** Zip each folder inside `skills/` and upload it as its own skill, or copy both folders into `~/.claude/skills/`. The job-search skill needs the master installed too. Files don't update on their own.
+
+Use one way or the other, so you don't end up with two copies of each skill.
+
+When a shared rule changes, edit it in `universal-storytelling`. The job-search skill uses the new version the next time it runs.
 
 ## Adding a use case
 - **Only the length or layout differs** (for example a podcast intro): add a format guide to `universal-storytelling/references/` and list it in its `SKILL.md`.
