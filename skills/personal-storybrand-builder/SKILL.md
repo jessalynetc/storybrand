@@ -19,7 +19,7 @@ This is a child skill. `universal-storytelling` is the master: it holds the rule
 | 2 Evidence | `references/evidence-and-voice.md` (labels, contradiction check) | `references/evidence-rules.md` |
 | 6 Synthesis | `references/story-check.md` (message audit) | The synthesis checklist in the stage guide |
 | 7 Applications, 8 Pitch | `references/story-shapes.md`, the voice rules, the story check | `references/voice-and-copy.md` |
-| 8b Application assets | `references/web-page.md`, `references/outreach.md`, the story check | `references/application-assets.md` |
+| 8b Application assets | `references/web-page.md`, `references/outreach.md`, the story check | `references/application-assets.md`, `references/landing-page-visual-system.md` |
 
 - The phases, their order and the approvals below stay in charge. Don't run the master's own workflow on top of them.
 - The BrandScript takes the place of the master's story brief. It needs the evidence and audience work from Phases 1 to 4, so don't write a brief first.
@@ -142,7 +142,7 @@ Read `references/application-assets.md` first. Suggest a tier and let the person
 Then work in this order, skipping what the tier doesn't include, with approval after each step:
 
 1. **Pitch deck** (A, short version for C): the company's story in slides, with the company as the hero.
-2. **Fit landing page** (A and B): why the candidate fits, for the hiring team.
+2. **Fit landing page** (A and B): why the candidate fits, for the hiring team. Once the copy is approved, style it with `references/landing-page-visual-system.md`.
 3. **Fictional case study and prototype:** optional, Tier A only. An independent idea that shows how the candidate thinks, linked from the landing page. It has four gates and a research time limit.
 4. **Intro video** (A and B): write the script. The person records it and sends it back, so remind them it is needed. The page can go live without it.
 5. **Outreach message** (A and B, optional for C): a LinkedIn or email message to the hiring team, using the master's `references/outreach.md`.

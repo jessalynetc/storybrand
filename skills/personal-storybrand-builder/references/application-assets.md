@@ -74,6 +74,7 @@ Tell the customer's story as the main line. Beside each chapter, add a short **d
 - Name it an independent concept on every page: fictional people and data, public sources only.
 - Never claim customer validation, company data or company approval. "I found no public sign of X" is not "X doesn't exist".
 - Don't copy the company's logo, fonts, illustrations or screens.
+- Style the landing page and case study with `landing-page-visual-system.md`: black and white, colour only from the candidate's photos, glass only over a photo, charts drawn from the prototype's data file.
 - List what is untested and how it would be tested.
 - Say where AI tools helped if asked, or if the role cares about it.
 

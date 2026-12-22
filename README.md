@@ -21,7 +21,7 @@ skills/
 │   └── evals/                        # Sample test requests
 └── personal-storybrand-builder/   # CHILD: job search and personal brand
     ├── SKILL.md                      # The workflow (phases 0–9)
-    ├── references/                   # Career-only additions
+    ├── references/                   # Career-only additions, incl. landing-page-visual-system.md
     └── templates/                    # Intake, knowledge base, pitch kit, application workspace
 ```
 
