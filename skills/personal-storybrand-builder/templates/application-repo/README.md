@@ -23,6 +23,7 @@ Keep this repository private. Publish only `site/`, after the publishing check.
 | `07-landing-page.md` | Approved landing page copy and sources |
 | `08-concept/` | Optional, Tier A: case study and prototype working files |
 | `09-outreach.md` | Messages to the hiring team and replies |
+| `10-intro-video.md` | Script, recording checklist and video link |
 | `site/` | The built page. The only folder that is published |
 | `research/` | Original research files |
 

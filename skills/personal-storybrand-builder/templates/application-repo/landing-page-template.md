@@ -6,6 +6,7 @@
 |---|---|---|
 | Opening line (the result) | | |
 | Who I am, in one line | | |
+| Intro video (add when recorded, leave out until then) | | |
 | Concept link (if there is one) | | |
 | Their problem 1 | | |
 | Their problem 2 | | |

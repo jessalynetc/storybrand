@@ -53,7 +53,11 @@ It turns scattered career material (resumes, case studies, recommendations, self
 - A **BrandScript** built one approved stage at a time
 - **Ready-to-use copy:** portfolio hero, LinkedIn, resume summary, interview intros
 - **Tailored pitch kits** for specific roles
-- **Application assets** in order: pitch deck, landing page that explains your fit, an optional concept case study and prototype for top-priority roles, and a message to the hiring team
+- **Application assets** matched to how much each role matters, plus a message to the hiring team:
+  - **Tier A:** pitch deck, landing page, intro video, and an optional concept case study and prototype
+  - **Tier B:** landing page and intro video
+  - **Tier C:** short pitch deck
+  - The skill writes the video script. You record the video and add it
 
 Each new project, metric or recommendation goes through a simple update protocol, so approved decisions are never silently overwritten. Missing evidence never blocks progress.
 

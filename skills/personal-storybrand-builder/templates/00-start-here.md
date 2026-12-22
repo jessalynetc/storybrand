@@ -20,6 +20,7 @@ This skill knows nothing about you. The results are only as good as what you giv
 - [ ] **Why this company,** in your own words
 - [ ] **Stage and contacts:** applied, referred or interviewing, and who you'll speak to
 - [ ] **For a landing page:** contact email, profile and portfolio links, where to host it, any visual style you like
+- [ ] **For an intro video (Tier A and B):** you record it yourself, 60 to 90 seconds. The skill writes the script. You can add the video after the page is built
 - [ ] **For a concept and prototype:** hours you can spend, the deadline, and the tools you can use
 - [ ] **For outreach:** the person's name, role, profile link and any real connection
 

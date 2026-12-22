@@ -1,6 +1,6 @@
 ---
 name: personal-storybrand-builder
-description: Build an evidence-backed personal brand for a job seeker using the 7-part StoryBrand structure. Use when someone wants to capture their strengths, experiences and ideal job descriptions, define their positioning, write a BrandScript, create portfolio, LinkedIn, resume or interview copy, or apply for a specific role with a tailored pitch, deck, landing page, concept case study or message to the hiring team. The brand keeps evolving as they add materials. Builds on the universal-storytelling skill for shared story, evidence and voice rules.
+description: Build an evidence-backed personal brand for a job seeker using the 7-part StoryBrand structure. Use when someone wants to capture their strengths, experiences and ideal job descriptions, define their positioning, write a BrandScript, create portfolio, LinkedIn, resume or interview copy, or apply for a specific role with a tailored pitch, deck, landing page, intro video script, concept case study or message to the hiring team. The brand keeps evolving as they add materials. Builds on the universal-storytelling skill for shared story, evidence and voice rules.
 ---
 
 # Personal StoryBrand Builder
@@ -133,14 +133,21 @@ Use `templates/11-job-pitch-kit.md`. Inputs: the JD (fetch it), any company rese
 - Write the 2-minute "tell me about yourself" as a hero journey (the master's personal story shape), plus scripts for gaps, a 90-day plan in the person's Plan steps, questions to ask, a closing line, and a "do not say" list.
 
 ### Phase 8b · Application assets
-Read `references/application-assets.md` first. Suggest a tier: **A** (interviewing, referral, dream company), **B** (strong fit) or **C** (standard resume). Then work in this order, with approval after each step:
+Read `references/application-assets.md` first. Suggest a tier and let the person decide:
 
-1. **Pitch deck:** the company's story in slides, with the company as the hero.
-2. **Fit landing page:** why the candidate fits, for the hiring team.
+- **A** (interviewing, referral, dream company): the full set, plus an intro video.
+- **B** (strong fit): landing page and an intro video.
+- **C** (everything else worth applying to): a short pitch deck only.
+
+Then work in this order, skipping what the tier doesn't include, with approval after each step:
+
+1. **Pitch deck** (A, short version for C): the company's story in slides, with the company as the hero.
+2. **Fit landing page** (A and B): why the candidate fits, for the hiring team.
 3. **Fictional case study and prototype:** optional, Tier A only. An independent idea that shows how the candidate thinks, linked from the landing page. It has four gates and a research time limit.
-4. **Outreach message:** a LinkedIn or email message to the hiring team, using the master's `references/outreach.md`.
+4. **Intro video** (A and B): write the script. The person records it and sends it back, so remind them it is needed. The page can go live without it.
+5. **Outreach message** (A and B, optional for C): a LinkedIn or email message to the hiring team, using the master's `references/outreach.md`.
 
-Set up one private repo (or folder) per application, using `templates/application-repo/`:
+For tiers A and B, set up one private repo (or folder) per application. For C, a folder with the posting, fit map and deck outline is enough. Create only the files the tier needs, from `templates/application-repo/`:
 - `_brand/`: copy of the BrandScript, evidence ledger and do-not-say list. This is the only source of claims.
 - `01-jd.md`: snapshot of the posting. Paste the original text, because postings disappear.
 - `02-company-research.md`: facts, inferences and hypotheses, labelled.
@@ -151,6 +158,7 @@ Set up one private repo (or folder) per application, using `templates/applicatio
 - `07-landing-page.md`: approved copy with sources. The built page goes in `site/`, the only folder that is published.
 - `08-concept/`: optional. Problem, story, assumptions, prototype scope and publishing check.
 - `09-outreach.md`: drafts, who they went to and what happened.
+- `10-intro-video.md`: script, recording checklist and the video link.
 
 Publishing a page and sending a message are the candidate's decisions. Never do either without a clear yes.
 
