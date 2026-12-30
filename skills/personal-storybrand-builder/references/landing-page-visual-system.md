@@ -135,7 +135,7 @@ These apply to every landing page.
 - The Fact or Assumption badge always sits above the text.
 
 **Steps on one path**
-- Join steps that follow each other with a dot for each step and one thin line. Across on a desktop, down the left side on a phone. A filled dot means the step is done.
+- Join steps that follow each other with a dot for each step and one thin line. Across on a desktop, down the left side on a phone. A filled dot means the step is done. Draw open circles with the same 1px line, here and in map or chart legends.
 - Label next steps Step 1, 2, 3, not by how long they take. A 90 day plan keeps its months.
 - The heading should describe a path, such as "Three steps to a decision", not a choice between options.
 
