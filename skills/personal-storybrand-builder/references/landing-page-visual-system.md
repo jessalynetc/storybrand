@@ -115,7 +115,7 @@ Charts replace decorative illustrations of the problem. A hiring reader trusts a
 
 ## 8. Honesty on the page
 - A visible notice at the top and in the footer: independent application, not affiliated with the company, fictional people and data, public sources as of a date.
-- A Sources section after the closing panel, on the plain page background. Number the entries to match the links beside each claim. Use small text for publisher, date and page.
+- A Sources section after the closing panel, on the plain page background. Number the entries to match the raised footnote numbers in the text. Each number jumps to its entry, the entry is highlighted on arrival, and "Back to text" returns to the claim. Use small text for publisher, date and page.
 - Label proof as shipped, in progress or concept.
 - Mark anything proposed as a proposal.
 

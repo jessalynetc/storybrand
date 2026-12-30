@@ -47,7 +47,10 @@ Follow the master's `web-page.md` for the writing, with this order. The template
 Say on the page that it is an independent application and not affiliated with the company.
 
 **Sources rule (every landing page)**
-- Every fact, figure and piece of user feedback from outside the candidate's own work names its original source in two places: a numbered link beside the claim, and the same number in the Sources section.
+- Every fact, figure and piece of user feedback from outside the candidate's own work carries a small raised footnote number, like a research paper or a bank disclosure. The number matches a full entry in the Sources section.
+- Keep source names, dates and links out of the body text. The number is the only citation there.
+- Tapping the number jumps to its entry. Each entry has a "Back to text" link that returns to the claim.
+- Screen readers hear "Source 3", not only "3". The tap area is at least 24 by 24 pixels, and the number doesn't change the line spacing.
 - Link the original document, not an article or AI answer that repeats it. Open it before citing it. A search snippet is not a source.
 - Each entry gives the title, publisher, date, page number for a long document, and what it supports on the page.
 - State in one line that project details and results come from the candidate's own work. Their evidence stays in the private ledger.
@@ -114,4 +117,4 @@ Show the results to the candidate and wait for approval. A public page can be co
 - [ ] Contact details are the ones the candidate wants public
 - [ ] The intro video has captions and shows nothing confidential, or its section is left out
 - [ ] Every link works, and the page reads well on a phone and by keyboard, with enough contrast
-- [ ] Every outside fact and figure has a numbered source beside it and in the Sources section, and each original was opened
+- [ ] Every outside fact and figure has a footnote number that jumps to its full entry in the Sources section, and each original was opened
