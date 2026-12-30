@@ -33,11 +33,12 @@ A quiet black and white page. Colour comes only from photography. Content that f
 |---|---|---|
 | Display | 40 to 64px, fluid | Hero line, one per page |
 | H2 | 32 to 48px, fluid | Section headings, closing heading |
-| H3 | 22px sans, medium | Row and card titles |
+| H3 | 22px sans, regular (20px on a phone) | Row and card titles |
 | Body | 17px / 27px | Text, max 60 characters wide |
 | Small | 13 to 14px | Captions, labels, notices |
 
 - To make something smaller, move it one step down the scale. Don't invent an in-between size.
+- Only one style leads in each section. The section heading is the large serif. Row, card, step and caption titles are the sans at 20 to 22px, regular weight, so they never compete with it.
 - No giant name wordmark. The page is about the hiring team, not the candidate.
 
 ## 3. Layout
