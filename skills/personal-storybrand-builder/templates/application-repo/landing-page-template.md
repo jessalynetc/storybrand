@@ -19,6 +19,13 @@
 | Next steps: skim · explore · talk | | |
 | First 90 days (proposal) | | |
 | Closing line and contact | | |
+| Sources (numbered, in reading order) | | |
+
+**Sources:** see the sources rule in `references/application-assets.md`.
+
+| No. | Title and link | Publisher and date | Page | Used for | Opened on |
+|---|---|---|---|---|---|
+| 1 | | | | | |
 
 **Independence notice:** Independent application by <name>. Not affiliated with or endorsed by <company>. Company facts come from public sources as of <date>.
 

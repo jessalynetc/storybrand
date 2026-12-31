@@ -42,8 +42,21 @@ Follow the master's `web-page.md` for the writing, with this order. The template
 8. **Next steps:** offer three depths, such as skim, explore and talk, with an honest time for each.
 9. **First 90 days:** titled as a proposal, not an assumed roadmap.
 10. **Close:** the result, one contact action.
+11. **Sources:** a numbered list of every outside fact and figure on the page, after the close and before the footer.
 
 Say on the page that it is an independent application and not affiliated with the company.
+
+**Sources rule (every landing page)**
+- Every fact, figure and piece of user feedback from outside the candidate's own work carries a small raised footnote number, like a research paper or a bank disclosure. The number matches a full entry in the Sources section.
+- Keep source names, dates and links out of the body text. The number is the only citation there.
+- Tapping the number jumps to its entry. Each entry has a "Back to text" link that returns to the claim.
+- Screen readers hear "Source 3", not only "3". The tap area is at least 24 by 24 pixels, and the number doesn't change the line spacing.
+- Link the original document, not an article or AI answer that repeats it. Open it before citing it. A search snippet is not a source.
+- Each entry gives the title, publisher, date, page number for a long document, and what it supports on the page.
+- State in one line that project details and results come from the candidate's own work. Their evidence stays in the private ledger.
+- Keep the year beside older findings, and say who is speaking: a survey, a committee or one person's post.
+- If the original can't be found or opened, leave the claim off the page.
+- Use an appendix only for a case study with long research. A landing page gets a Sources section.
 
 ## Fictional case study and prototype (optional, Tier A)
 This can take days, so ask first: is the role worth it, is there time before the interview, and does the role value this kind of proof? For a role where building isn't relevant, offer a written analysis, a sample plan or a process redesign instead.
@@ -104,4 +117,4 @@ Show the results to the candidate and wait for approval. A public page can be co
 - [ ] Contact details are the ones the candidate wants public
 - [ ] The intro video has captions and shows nothing confidential, or its section is left out
 - [ ] Every link works, and the page reads well on a phone and by keyboard, with enough contrast
-- [ ] Facts about the company carry a source and a date
+- [ ] Every outside fact and figure has a footnote number that jumps to its full entry in the Sources section, and each original was opened

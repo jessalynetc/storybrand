@@ -33,11 +33,12 @@ A quiet black and white page. Colour comes only from photography. Content that f
 |---|---|---|
 | Display | 40 to 64px, fluid | Hero line, one per page |
 | H2 | 32 to 48px, fluid | Section headings, closing heading |
-| H3 | 22px sans, medium | Row and card titles |
-| Body | 17px / 27px | Text, max 60 characters wide |
-| Small | 13 to 14px | Captions, labels, notices |
+| H3 | 22px sans, regular (20px on a phone) | Row and card titles |
+| Body | 16px / 25px, regular | Every paragraph, including the hero description, the closing and figure captions. Never bold. Max 60 characters wide |
+| Small | 13 to 14px | Badges, legends, source details, notices |
 
 - To make something smaller, move it one step down the scale. Don't invent an in-between size.
+- Only one style leads in each section. The section heading is the large serif. Row, card, step and caption titles are the sans at 20 to 22px, regular weight, so they never compete with it.
 - No giant name wordmark. The page is about the hiring team, not the candidate.
 
 ## 3. Layout
@@ -113,12 +114,42 @@ Charts replace decorative illustrations of the problem. A hiring reader trusts a
 - Accessibility: give each chart a text alternative built from the same numbers. Use a real HTML table for comparisons.
 - Remove labels that collide. Keep only the first and last date on small charts.
 
-## 8. Honesty on the page
+## 8. Figures, comparisons and steps
+These apply to every landing page.
+
+**Image frame**
+- Put every image, map, diagram and mock-up in a rounded frame with a 12px radius, the same as the case study images on the candidate's portfolio. Check the live portfolio in case its radius has changed.
+- Clip the picture to the frame. No shadow. Use a light grey background when the picture doesn't fill it.
+- Place each figure under the finding it explains, with a short heading and caption that say what it shows.
+
+**Problem against solution**
+- Give both sides the same frame. A dashed line marks the problem as it is now. A solid line marks how the candidate would solve it.
+- Put "vs" between them: side by side on a desktop, stacked on a phone.
+- Also say which side is which in the headings, so the line style isn't the only signal.
+
+**Past work**
+- Above each project title, add a small number (01, 02, 03) and the company name in a badge.
+- No status badge under the text. Say in the last sentence whether it shipped, and when.
+
+**Facts with a chart**
+- Text on the left, lined up with the text in the rows below. Chart on the right.
+- The Fact or Assumption badge always sits above the text.
+
+**Steps on one path**
+- Join steps that follow each other with a dot for each step and one thin line. Across on a desktop, down the left side on a phone. A filled dot means the step is done. Draw open circles with the same 1px line, here and in map or chart legends.
+- Label next steps Step 1, 2, 3, not by how long they take. A 90 day plan keeps its months.
+- The heading should describe a path, such as "Three steps to a decision", not a choice between options.
+
+**Company material**
+- Check the company's terms of use before showing a screenshot of its site or reports. If they need written permission, draw the figure, or use open data with its licence credited.
+
+## 9. Honesty on the page
 - A visible notice at the top and in the footer: independent application, not affiliated with the company, fictional people and data, public sources as of a date.
+- A Sources section after the closing panel, on the plain page background. Number the entries to match the raised footnote numbers in the text. Each number jumps to its entry, the entry is highlighted on arrival, and "Back to text" returns to the claim. Use small text for publisher, date and page.
 - Label proof as shipped, in progress or concept.
 - Mark anything proposed as a proposal.
 
-## 9. Before it goes live
+## 10. Before it goes live
 - Screenshot desktop (1440) and phone (390) full pages and read them section by section.
 - Run an accessibility check (axe or similar) and a horizontal overflow check at both sizes.
 - Check contrast of text on glass and on photos.
